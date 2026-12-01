@@ -2,6 +2,26 @@
 
 A PHP and MySQL college attendance application with admin, teacher and student portals, OTP and voice-assisted attendance, analytics, leave requests, exam schedules and printable ID/admit cards.
 
+## Screenshots
+
+Dark-mode interface captured from the local application.
+
+### Sign-in page
+
+![Sign-in page](docs/screenshots/login.webp)
+
+### Teacher dashboard
+
+![Teacher dashboard](docs/screenshots/teacher-dashboard.webp)
+
+### Attendance analytics
+
+![Attendance analytics](docs/screenshots/attendance-analytics.webp)
+
+### Live OTP session
+
+![Live OTP session](docs/screenshots/live-otp.webp)
+
 ## Features
 
 | Role | Capabilities |
