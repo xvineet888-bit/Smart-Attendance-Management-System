@@ -1,0 +1,9 @@
+# Apache: prevent direct download of configuration, SQL and private files.
+Options -Indexes
+<FilesMatch "(?i)(^\.|\.(sql|log|bak|zip|csv)$|^config\.local\.php$)">
+    Require all denied
+</FilesMatch>
+
+# Block direct access to legacy uploads if accidentally copied here.
+RewriteEngine On
+RewriteRule ^(?:uploads|private|attendance-private)(?:/|$) - [F,L,NC]

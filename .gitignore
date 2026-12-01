@@ -1,0 +1,35 @@
+# Local secrets and private data
+.env
+.env.*
+!.env.example
+/config.local.php
+/students.csv
+/uploads/
+/attendance-private/
+*.log
+*.zip
+*.bak
+# Database exports (keep the supplied schema and migration)
+*.sql
+!/database.sql
+!/migrations/*.sql
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# All local CSV files except the fictional example
+*.csv
+!/examples/students.example.csv
+/private/
+
+# Additional private exports and backups
+*.sql.gz
+*.sql.zip
+*.dump
+*.7z
+*.rar
+*.xlsx
+*.xls
+/backups/
